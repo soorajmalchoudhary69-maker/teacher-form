@@ -1,126 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Teacher Report Form</title>
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teacher Report Form</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; padding: 25px; font-family: Arial, sans-serif; background: #edf2f8; }
+.container { max-width: 650px; margin: auto; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.08); }
+header { padding: 25px; background: #214a91; color: white; text-align: center; }
+header h1 { margin: 0; font-size: 28px; }
+header p { margin: 8px 0 0; opacity: 0.9; }
+form { padding: 25px; }
+h2 { color: #214a91; font-size: 20px; }
+label { display: block; font-weight: bold; margin-bottom: 6px; }
+input, select, textarea { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 7px; font-size: 15px; background: #f8fafc; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: #214a91; background: white; }
+.line { height: 1px; background: #e2e8f0; margin: 20px 0; }
+button { padding: 12px 20px; border: none; border-radius: 7px; font-size: 16px; cursor: pointer; background: #214a91; color: white; }
+footer { text-align: center; background: #f8fafc; padding: 15px; color: #64748b; font-size: 14px; }
+</style>
 </head>
-
 <body>
-
 <div class="container">
+<header>
+<h1>Teacher Report Form</h1>
+<p>Share your Complaints and Feedback</p>
+</header>
 
-    <header>
-        <h1>Teacher Report Form</h1>
-        <p>Share your complaints and feedback</p>
-    </header>
+<form onsubmit="alert('Tu to gya bete!! Ab tu dekh tere saath kya hoga!!'); return false;">
+<h2>Student Information</h2>
+<label for="studentName">Student Name:</label>
+<input type="text" name="studentName" id="studentName" placeholder="Enter your name" required>
+<br><br>
+<label for="class">Class:</label>
+<select name="class" id="class" required>
+<option value="">Select Class</option>
+<option>Class 6</option>
+<option>Class 7</option>
+<option>Class 8</option>
+<option>Class 9</option>
+<option>Class 10</option>
+<option>Class 11</option>
+<option>Class 12</option>
+</select>
+<br><br>
+<label for="section">Section:</label>
+<select name="section" id="section">
+<option value="">Select Section</option>
+<option>A</option>
+<option>B</option>
+<option>C</option>
+<option>D</option>
+<option>E</option>
+</select>
+<br><br>
+<label for="district">District:</label>
+<select name="district" id="district">
+<option value="">Select District</option>
+<option>Patna</option>
+<option>Gaya</option>
+<option>Muzaffarpur</option>
+<option>Bhagalpur</option>
+<option>Nalanda</option>
+<option>Ara</option>
+<option>Buxar</option>
+<option>Other</option>
+</select>
+<br><br>
+<label for="city">City / Town:</label>
+<input type="text" name="city" id="city" placeholder="Enter your city">
+<br><br>
+<div class="line"></div>
 
-    <form onsubmit="alert('Your report has been submitted successfully!'); return false;">
+<h2>Teacher Information</h2>
+<label for="teacherName">Teacher Name:</label>
+<input type="text" name="teacherName" id="teacherName" placeholder="Enter teacher's name" required>
+<br><br>
+<label for="subject">Subject:</label>
+<select name="subject" id="subject">
+<option value="">Select Subject</option>
+<option>Hindi</option>
+<option>English</option>
+<option>Mathematics</option>
+<option>Science</option>
+<option>Social Science</option>
+<option>Computer</option>
+</select>
+<br><br>
+<div class="line"></div>
 
-        <h2>Student Information</h2>
+<h2>Complaint Information</h2>
+<label for="category">Complaint Category:</label>
+<select name="category" id="category">
+<option value="">Select Category</option>
+<option>Teaching Related</option>
+<option>Behaviour Related</option>
+<option>Marks Related</option>
+<option>Other</option>
+</select>
+<br><br>
+<label for="details">Complaint Details:</label>
+<textarea name="complaint" rows="5" id="details" placeholder="Describe your complaint..." required></textarea>
+<br><br>
+<label for="feedback">Feedback / Suggestions:</label>
+<textarea name="feedback" rows="4" id="feedback" placeholder="Write your feedback..."></textarea>
+<br><br>
+<div class="line"></div>
 
-        <label>Student Name</label>
-        <input type="text" name="studentName"
-               placeholder="Enter your name" required>
+<h2>Submission Details</h2>
+<label for="date">Date:</label>
+<input type="date" name="date" id="date" required>
+<br><br>
+<label for="time">Time:</label>
+<input type="time" name="time" id="time" required>
+<br><br>
+<button type="submit">Submit Report</button>
+<br><br>
+</form>
 
-        <label>Class</label>
-        <select name="class" required>
-            <option value="">Select Class</option>
-            <option>Class 6</option>
-            <option>Class 7</option>
-            <option>Class 8</option>
-            <option>Class 9</option>
-            <option>Class 10</option>
-            <option>Class 11</option>
-            <option>Class 12</option>
-        </select>
-
-        <label>Section</label>
-        <select name="section">
-            <option value="">Select Section</option>
-            <option>A</option>
-            <option>B</option>
-            <option>C</option>
-            <option>D</option>
-        </select>
-
-        <label>District</label>
-        <select name="district">
-            <option value="">Select District</option>
-            <option>Patna</option>
-            <option>Gaya</option>
-            <option>Nalanda</option>
-            <option>Muzaffarpur</option>
-            <option>Other</option>
-        </select>
-
-        <label>City / Town</label>
-        <input type="text" name="city"
-               placeholder="Enter your city">
-
-        <div class="line"></div>
-
-        <h2>Teacher Information</h2>
-
-        <label>Teacher Name</label>
-        <input type="text" name="teacherName"
-               placeholder="Enter teacher's name" required>
-
-        <label>Subject</label>
-        <select name="subject">
-            <option value="">Select Subject</option>
-            <option>Mathematics</option>
-            <option>Science</option>
-            <option>English</option>
-            <option>Hindi</option>
-            <option>Social Science</option>
-            <option>Other</option>
-        </select>
-
-        <div class="line"></div>
-
-        <h2>Complaint Information</h2>
-
-        <label>Complaint Category</label>
-        <select name="category" required>
-            <option value="">Select Category</option>
-            <option>Teaching Related</option>
-            <option>Classroom Behaviour</option>
-            <option>Homework Related</option>
-            <option>Other</option>
-        </select>
-
-        <label>Complaint Details</label>
-        <textarea name="complaint" rows="5"
-                  placeholder="Describe your complaint..."
-                  required></textarea>
-
-        <label>Feedback / Suggestions</label>
-        <textarea name="feedback" rows="4"
-                  placeholder="Write your feedback..."></textarea>
-
-        <div class="line"></div>
-
-        <h2>Submission Details</h2>
-
-        <label>Date</label>
-        <input type="date" name="date" required>
-
-        <label>Time</label>
-        <input type="time" name="time" required>
-
-        <button type="submit">Submit Report</button>
-
-    </form>
-
-    <footer>
-        Teacher Report System
-    </footer>
+<footer>
+Teacher Report System
+</footer>
 
 </div>
-
 </body>
 </html>
